@@ -74,7 +74,7 @@ const VISUAL_MODES = [
   'rotating-snakes', 'fraser-spiral', 'troxler', 'necker-cube', 'rubin-vase',
   'cafe-wall', 'mach-bands', 'whites-illusion', 'cornsweet', 'expanding-hole',
   'glissando-illusion', 'speech-to-song', 'penrose-triangle', 'impossible-trident',
-  'pinna-brelstaff', 'scintillating-lustre', 'stepping-feet', 'breathing-square'
+  'pinna-brelstaff', 'scintillating-lustre', 'stepping-feet', 'breathing-square', 'lissajous-curves'
 ] as const;
 
 function AppContent() {
@@ -182,7 +182,7 @@ function AppContent() {
   };
 
   return (
-    <div className="min-h-screen bg-black text-white font-sans selection:bg-white/20 selection:text-white overflow-hidden">
+    <div className="min-h-screen bg-transparent text-white font-sans selection:bg-white/20 selection:text-white overflow-hidden">
       <AnimatePresence>
         {isEntering && (
           <motion.div

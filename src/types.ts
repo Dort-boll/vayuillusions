@@ -7,7 +7,8 @@ export type VisualMode =
   | 'rotating-snakes' | 'fraser-spiral' | 'troxler' | 'necker-cube' | 'rubin-vase'
   | 'cafe-wall' | 'mach-bands' | 'whites-illusion' | 'cornsweet' | 'expanding-hole'
   | 'glissando-illusion' | 'speech-to-song' | 'penrose-triangle' | 'impossible-trident'
-  | 'pinna-brelstaff' | 'scintillating-lustre' | 'stepping-feet' | 'breathing-square';
+  | 'pinna-brelstaff' | 'scintillating-lustre' | 'stepping-feet' | 'breathing-square'
+  | 'lissajous-curves';
 
 export interface AudioSettings {
   baseFreq: number;
@@ -392,6 +393,18 @@ export const ILLUSIONS: IllusionEntry[] = [
     visualMode: 'breathing-square',
     defaultSettings: {
       visual: { intensity: 0.9, speed: 0.6, distortion: 0.2, kaleidoscope: 0 }
+    }
+  },
+  {
+    id: 'lissajous-curves',
+    title: 'Lissajous Curves',
+    category: 'multisensory',
+    description: 'Complex harmonic motion visualized as intersecting curves, reacting to audio frequencies.',
+    science: 'Lissajous curves represent the graph of a system of parametric equations which describe complex harmonic motion.',
+    visualMode: 'lissajous-curves',
+    defaultSettings: {
+      visual: { intensity: 1.0, speed: 1.0, distortion: 0.5, kaleidoscope: 0 },
+      audio: { isPlaying: true, baseFreq: 220, beatFreq: 5 }
     }
   }
 ];
